@@ -1,6 +1,0 @@
-{
-  "name": "Plateforme HISWACA",
-  "description": "Plateforme web professionnelle de communication interne et de collaboration pour le projet HISWACA.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
